@@ -14,6 +14,7 @@ pays for no model and holds no API key.
 | `cv.mjs` | The CV as data, and four tools over it: `get_profile`, `list_roles`, `search_experience`, `leave_message`. |
 | `server.mjs` | Serves the page and a stateless MCP server at `/api/mcp` (Streamable HTTP, POST only). |
 | `e2e/approval.mjs` | Drives the page in Chrome with a played wallet: approve, decline, always approve, reload. |
+| `e2e/search-card.mjs` | Checks that the search bar shows the card too, and that Decline runs nothing. |
 
 The three read tools run at once. `leave_message` changes something, so both elements have `approval="ask"` and show
 a card before it runs.
