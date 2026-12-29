@@ -38,13 +38,13 @@ stands in for the model. Set `ELEMENTS` to a locally built `aiconnect-elements.j
 
 - No TensorPass site key yet, so a visitor with no wallet gets no free answers.
 - `leave_message` keeps the message in memory and sends it nowhere.
-- I have driven it with the played wallet only, not yet with a real model.
+- So far it has run with the played wallet only, not yet with a real model.
 
 ## What I found while building it
 
 The card of `leave_message` names the action with the title my MCP server gives it, "Leave a message for Arteom".
-Once I approved it, its line in the chat showed the code name, `leave_message`. A declined call kept the title, so one
-chat named the same tool two ways. `docs/repro-approved-line.mjs` shows it from a clone of AI Connect.
+Once the card is approved, its line in the chat shows the code name, `leave_message`. A declined call keeps the title, so one
+chat names the same tool two ways. `docs/repro-approved-line.mjs` shows it from a clone of AI Connect.
 
 | Before | After |
 | --- | --- |
