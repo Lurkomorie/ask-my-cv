@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ask my CV · Arteom Trifaniuc</title>
+  <style>
+    body { margin: 0; font: 16px/1.6 system-ui, sans-serif; background: #0d1210; color: #d7e4dc; }
+    main { max-width: 44rem; margin: 0 auto; padding: 4rem 1.5rem; }
+    h1 { font-size: 2.2rem; margin: 0 0 .25rem; }
+    p.lead { color: #8fb3a0; margin-top: 0; }
+    a { color: #7fe0a8; }
+    aiconnect-search { display: block; margin: 2rem 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Arteom Trifaniuc</h1>
+    <p class="lead">AI product engineer. Full-stack, LLM agents and evals.</p>
+    <p>Ask about my work instead of reading a PDF. The answer runs on your own AI account through
+      <a href="https://github.com/tensorpass/aiconnect">AI Connect</a>, and reads my CV through this page's MCP server.</p>
+
+    <aiconnect-search mcp="/api/mcp"
+      system="You answer questions about Arteom Trifaniuc's work from his CV. Read the CV with the tools before you answer, and say so when the CV does not cover a question."
+      suggestions='["What has he shipped with LLMs?", "Does he know streaming and SSE?", "Where did he work on evals?"]'></aiconnect-search>
+
+    <p>The chat at the lower right can also leave me a message. It asks you before it does, and this demo keeps the
+      message in memory only.</p>
+
+    <p>The full CV is on <a href="https://arteom-trifaniuc.com">arteom-trifaniuc.com</a>.</p>
+  </main>
+
+  <aiconnect-chat variant="popup" mcp="/api/mcp" credit approval="ask"
+    system="You answer questions about Arteom Trifaniuc's work from his CV. Read the CV with the tools before you answer, and say so when the CV does not cover a question. When the visitor asks to leave him a message, call leave_message."
+    tool-labels='{"get_profile": "Reading the profile", "list_roles": "Reading the roles", "search_experience": "Searching the CV"}'></aiconnect-chat>
+
+  <script src="https://cdn.jsdelivr.net/npm/@tensorpass/aiconnect-elements@0.1/dist/aiconnect-elements.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "name": "ask-my-cv",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A CV page whose chat runs on the visitor's own AI account through AI Connect and reads the CV over MCP.",
+  "scripts": { "start": "node server.mjs", "test": "node --test" },
+  "dependencies": { "@modelcontextprotocol/sdk": "^1.32.2" },
+  "devDependencies": { "@playwright/test": "^1.50.0" }
+}
