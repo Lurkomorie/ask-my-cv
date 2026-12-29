@@ -15,12 +15,12 @@ pays for no model and holds no API key.
 | `server.mjs` | Serves the page and a stateless MCP server at `/api/mcp` (Streamable HTTP, POST only). |
 | `e2e/approval.mjs` | Drives the page in Chrome with a played wallet: approve, decline, always approve, reload. |
 
-The three read tools run at once. `leave_message` changes something, so the chat has `approval="ask"` and shows a
-card before it runs.
+The three read tools run at once. `leave_message` changes something, so both elements have `approval="ask"` and show
+a card before it runs.
 
 ## Run it
 
-Node.js 20 or later.
+Node.js 24 or later, the versions I ran it on (24.22 and 26.15).
 
 ```bash
 npm install
